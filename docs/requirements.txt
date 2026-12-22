@@ -4,7 +4,7 @@ sphinx-collapse>=0.1
 sphinx-subfigure>=0.2
 sphinxcontrib-mermaid>=0.7
 myst-parser>=0.18
-docutils==0.16
+docutils==0.23.1
 
 cython>=0.28
 PyGlm>=1.2
